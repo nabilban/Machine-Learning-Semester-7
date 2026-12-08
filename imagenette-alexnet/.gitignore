@@ -1,0 +1,15 @@
+# Dataset Imagenette (unduh/ekstrak lokal, jangan commit)
+imagenette2-160/
+imagenette2-160.tgz
+*.tgz
+
+# Environment Python lokal
+.venv/
+venv/
+.env/
+
+# Notebook/runtime artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store

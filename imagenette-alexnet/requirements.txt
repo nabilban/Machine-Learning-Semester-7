@@ -1,0 +1,10 @@
+# Install PyTorch sesuai OS/CPU/GPU dari https://pytorch.org/get-started/locally/
+torch>=2.4,<3
+torchvision>=0.19,<1
+numpy>=1.26,<3
+pandas>=2.2,<4
+matplotlib>=3.9,<4
+scikit-learn>=1.5,<2
+Pillow>=10,<13
+ipykernel>=6,<8
+jupyter>=1,<2
